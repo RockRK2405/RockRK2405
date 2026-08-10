@@ -1,6 +1,6 @@
 <h1 align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=22D3EE&center=true&vCenter=true&random=false&width=750&lines=Hey%2C+I%27m+Rudra+Khale+%F0%9F%91%8B;AI%2FML+Engineer+%C2%B7+C%2B%2B+%C2%B7+Backend+Systems;Building+Vision+AI%2C+RAG+%26+Agentic+Pipelines;M.Tech+CSE+(AIML)+%40+VIT+Vellore"
+    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=25&pause=1000&color=22D3EE&center=true&vCenter=true&random=false&width=750&lines=Hey%2C+I%27m+Rudra+Khale+%F0%9F%91%8B;AI%2FML+Engineer+%C2%B7+C%2B%2B+%C2%B7+Backend+Systems;Building+Vision+AI%2C+RAG+%26+Agentic+Pipelines;B.Tech+CSE+%40+VIT+Vellore"
     alt="Typing SVG"
   />
 </h1>
