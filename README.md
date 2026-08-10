@@ -6,16 +6,16 @@
 </h1>
 
 <p align="center">
-  <a href="https://your-portfolio-link.vercel.app/" target="_blank">
+  <a href="https://rockrk2405.github.io/Portfolio_rk/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:rudrakhale242005@gmail.com">
     <img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/your-linkedin/" target="_blank">
+  <a href="https://www.linkedin.com/in/rudra-khale-462165271/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/your-handle/" target="_blank">
+  <a href="https://leetcode.com/u/rudrakhale242005/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-1E1E1E?style=for-the-badge&logo=leetcode&logoColor=orange" alt="LeetCode" />
   </a>
 </p>
